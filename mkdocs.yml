@@ -139,3 +139,6 @@ nav:
     - Grid Trader: Strategies/Orchestrators/GridTrader.md
     - Risk Manager: Strategies/Orchestrators/RiskManager.md
     - Adaptive Preset: Strategies/Presets/AdaptiveMarketMode.md
+
+hooks:
+  - hooks/docs_locales.py

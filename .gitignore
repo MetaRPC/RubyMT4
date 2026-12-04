@@ -8,3 +8,6 @@ site/
 
 # Translation skeleton (local working doc, not part of the published docs)
 docs/All_Guides/TRANSLATING.md
+
+# MkDocs hook bytecode
+__pycache__/
