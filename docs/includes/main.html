@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+  {% if docs_fallback %}
+    <aside class="admonition note" lang="en" dir="ltr">
+      <p class="admonition-title">English documentation</p>
+      <p>This page has not been translated. <a href="{{ page.canonical_url }}">Read the English original</a>.</p>
+    </aside>
+  {% endif %}
+  {{ super() }}
+{% endblock %}
