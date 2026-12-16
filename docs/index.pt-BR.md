@@ -26,6 +26,8 @@ hide:
 
 > Esta página está em português. Os guias e as referências do SDK acessíveis pelos links ainda estão em inglês; as páginas sem tradução informam isso e indicam o original.
 
+[Ver o exemplo REST do MT4 em Ruby](https://livecodes.io/?mode=result&config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&htmlAttrs=data-lab%3D%22mt4-pt-ruby%22). Nunca insira chaves no LiveCodes. [Conecte um terminal de demonstração MT4](https://mrpc.pro/tutorials/console/mt4-workflow?lang=pt&utm_source=github&utm_medium=referral&utm_campaign=mt4_first_read&utm_content=rubymt4_pt) e execute o código em um ambiente privado para conferir o status HTTP.
+
 <div class="hx-wrap" markdown="0">
 <div class="hx-hero">
 <p class="hx-sub">Cliente Ruby para MetaTrader 4 via gRPC: conexão, dados da conta, cotações e solicitações de negociação controladas pela sua aplicação.</p>

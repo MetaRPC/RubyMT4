@@ -26,6 +26,8 @@ hide:
 
 > このページは日本語です。リンク先のSDKガイドとリファレンスは現在英語です。未翻訳のページには、その旨と英語の原文へのリンクを表示します。
 
+[MT4 の REST リクエストを Ruby で確認する](https://livecodes.io/?mode=result&config=https://raw.githubusercontent.com/MetaRPC/MetaRPC/0243b5b48ba2d9336d17efe451fc492f5b6d1d2a/request-lab/livecodes.json&htmlAttrs=data-lab%3D%22mt4-ja-ruby%22)。LiveCodes にキーを入力しないでください。[MT4 のデモ端末を接続](https://mrpc.pro/tutorials/console/mt4-workflow?lang=ja&utm_source=github&utm_medium=referral&utm_campaign=mt4_first_read&utm_content=rubymt4_ja)し、非公開の環境でコードを実行すると HTTP ステータスが表示されます。
+
 <div class="hx-wrap" markdown="0">
 <div class="hx-hero">
 <p class="hx-sub">gRPCでMetaTrader 4に接続するRubyクライアント。口座情報や相場データの取得から、アプリで制御する取引リクエストまで。</p>

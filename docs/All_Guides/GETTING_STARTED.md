@@ -94,7 +94,7 @@ The raw **`.proto`** sources (to regenerate stubs for another language or versio
 
 Connecting to the MetaRPC production endpoint (`mt4.mrpc.pro:443`) uses a personal **API key** — you get one just by registering on our site:
 
-1. **Sign up** — create a free account at **[https://mrpc.pro/signup](https://mrpc.pro/signup)**.
+1. **Sign up** — create a free account at **[https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=rubymt4_en)**.
 2. **Copy your key** — it's **provisioned automatically**; open the **[MT4 Client API Explorer](https://mrpc.pro/explorer/mt4-client)** and your key is shown at the top (*Active* · **Copy key**). Nothing to generate.
 3. **Use it** — pass the key to `MT4Sugar.create(host, port, api_key:)` (or set the `MRPC_API_KEY` environment variable instead of hard-coding it).
 

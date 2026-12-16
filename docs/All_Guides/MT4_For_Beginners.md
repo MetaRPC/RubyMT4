@@ -16,7 +16,7 @@ This SDK talks to your MT4 terminal over the network (gRPC to `mt4.mrpc.pro:443`
 
 ## Getting a demo account & API key
 
-**Registration and your API key are free.** Sign up at [mrpc.pro/signup](https://mrpc.pro/signup) and your key is provisioned automatically — nothing to generate; in the web Explorer it's even attached to every call for you. What costs money is **paid usage of the service** (for example the instant $1 demo below).
+**Registration and your API key are free.** Sign up at [mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=rubymt4_en) and your key is provisioned automatically — nothing to generate; in the web Explorer it's even attached to every call for you. What costs money is **paid usage of the service** (for example the instant $1 demo below).
 
 To run the SDK you also need an **MT4 demo account** (login / password / server). You can get one two ways:
 
