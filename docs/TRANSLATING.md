@@ -2,15 +2,14 @@
 
 ## Current translation coverage
 
-The documentation home page has substantive translations in Spanish (`es`),
-Japanese (`ja`) and Brazilian Portuguese (`pt-BR`). They preserve the product
-overview, session explanation, SDK-layer links and setup/playground/copier paths.
+The documentation home page and `All_Guides/SDK_Ecosystem` have translations in Spanish (`es`),
+Japanese (`ja`) and Brazilian Portuguese (`pt-BR`). The copier guide covers session IDs,
+volume steps and demo checks. The integration listing is linked in English.
 Other pages currently use the clearly labelled English fallback. Do not describe
 the whole SDK reference as translated. The Portuguese website uses `lang=pt`;
 the documentation locale is `pt-BR`.
 
-When the English product overview changes, review all three translated home
-pages together. Preserve SDK identifiers, authentication details and preview
+Review the three translations whenever the corresponding English page changes. Preserve SDK identifiers, authentication details and preview
 limitations. Full builds must retain reciprocal language links and individual
 canonicals for these translations, while untranslated references keep the
 English canonical.

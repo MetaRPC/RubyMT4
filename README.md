@@ -74,6 +74,8 @@ See `FLEET_AUDIT.md` for every verified call signature, and `examples/quickstart
 
 ## 🏃 How to Run Examples
 
+**Why does copying 0.03 lots at 1.5× fail on a 0.01 step?** Run a Ruby check without credentials or orders. [English](docs/All_Guides/SDK_Ecosystem.md) · [Español](docs/All_Guides/SDK_Ecosystem.es.md) · [日本語](docs/All_Guides/SDK_Ecosystem.ja.md) · [Português do Brasil](docs/All_Guides/SDK_Ecosystem.pt-BR.md)
+
 Clone the repository and run the quickstart example out-of-the-box:
 
 ```bash
